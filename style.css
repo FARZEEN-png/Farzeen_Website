@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  line-height: 1.6;
+  background-color: #fdf6fb; /* Light lavender background */
+  color: #2d2d2d;
+}
+
+header {
+  background: #6a1b9a; /* Deep purple */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #f8bbd0; /* Soft pink hover */
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #8e24aa; /* Purple section headings */
+}
+
+.project {
+  background: #ffffff;
+  margin-top: 20px;
+  padding: 15px;
+  border-left: 5px solid #ab47bc; /* Purple border */
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: 'Nunito', sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #ab47bc; /* Purple focus */
+  box-shadow: 0 0 5px rgba(171, 71, 188, 0.4);
+}
+
+form button {
+  padding: 12px 20px;
+  background: #ab47bc; /* Purple button */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background-color: #6a1b9a; /* Darker purple hover */
+}
+
+footer {
+  text-align: center;
+  background: #6a1b9a;
+  color: white;
+  padding: 15px 0;
+  margin-top: 30px;
+}
